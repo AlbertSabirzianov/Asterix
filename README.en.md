@@ -1,0 +1,125 @@
+![Picture](images/asterix_and_ideafix.png)
+# Asterix
+A game about Asterix, the cleverest and bravest warrior of a small, unconquered Gaulish village!
+The goal of the game is to defeat the Roman army and Julius Caesar himself. Be careful:
+Asterix is invulnerable only while under the effect of the magic potion, so don't forget
+to drink it before running into the Romans. To do that, you need to run up to
+the flask with the potion. Have fun!
+# Technologies
+The game is written with the popular pygame library.
+# Installation
+Download the game to your computer
+```commandline
+git clone https://github.com/AlbertSabirzianov/Asterix.git
+```
+Install the dependencies
+```commandline
+python3 -m venv Asterix
+cd Asterix
+pip install -r requirements.txt
+```
+Run the game
+```commandline
+python3 main.py
+```
+# Settings
+You can customize every aspect of the game. To do so,
+open the `settings.py` file and find the setting
+you need.
+### Image and music settings
+All variables starting with PATH_ specify the path to an image, like here
+```python
+PATH_TO_LANDSCAPE = 'images/landscape.png'
+PATH_TO_ASTERIX = 'images/Asterix_new_3.png'
+PATH_TO_ROMANS = 'images/w-romans.png'
+PATH_TO_FLASK = 'images/magic-flask.png'
+PATH_TO_ASTERIX_AND_IDEA_FIX = 'images/asterix_and_ideafix.png'
+PATH_TO_CESAR = 'images/cesar.png'
+PATH_TO_SUPER_POWER = 'images/superpower_new.png'
+PATH_TO_HELMET = 'images/casca.png'
+```
+Or to a sound file, like here
+```python
+PATH_TO_GAME_MUSIC = 'music/game_music.mp3'
+PATH_TO_HIT_MUSIC = 'music/hit.wav'
+PATH_TO_FLASK_MUSIC = 'music/flask.wav'
+PATH_TO_CRASH_MUSIC = 'music/mech-zvonkiy-yarkiy.wav'
+PATH_TO_WINNING_MUSIC = 'music/fanfar.wav'
+PATH_TO_ROMANS_FLY_MUSIC = 'music/romans_fly.mp3'
+```
+To replace the image of any character or background, or any
+sound or music, simply specify the path to the new
+file here.
+### Asterix settings
+Asterix's starting position
+```python
+ASTERIX_POSITION = (300, 300)
+```
+Number of lives
+```python
+ASTERIX_LIVES = 100
+```
+Asterix's size (the larger the number, the smaller Asterix is, and vice versa)
+```python
+ASTERIX_SIZE_DIVIDER = 5
+```
+Asterix's normal speed
+```python
+ASTERIX_SPEED = 10
+```
+Speed under the effect of the magic potion
+```python
+ASTERIX_MAGIC_SPEED = 20
+```
+Duration of the magic potion's effect
+```python
+ASTERIX_SUPER_POWER_TIME_OUT = 200
+```
+### Romans settings
+Speed of the Romans
+```python
+ROMANS_SPEED = 5
+```
+Speed at which Romans fly after being hit by Asterix
+```python
+ROMANS_FLY_SPEED = 50
+```
+Delay between new Romans appearing (how often a new Roman spawns)
+```python
+ROMANS_TIME_OUT = 50
+```
+Maximum number of Romans on the screen
+```python
+ROMANS_MAX_AMOUNT = 8
+```
+Size of the Roman army
+```python
+ROMANS_ARMY_SIZE = 60
+```
+Size of a Roman (the larger the number, the smaller the Roman is, and vice versa)
+```python
+ROMANS_SIZE_DIVIDER = 7
+```
+Smoothness of a Roman's movement
+```python
+ROMANS_SMOOTHNESS = 20
+```
+### Font settings
+Font
+```python
+FONT = 'script'
+```
+Font size
+```python
+FONT_SIZE = 80
+MINI_FONT_SIZE = 40
+```
+### End-of-game text
+Text shown when you win
+```python
+WINING_GAME_TEXT = 'YOU_WIN'
+```
+Text shown when you lose
+```python
+LOSE_GAME_TEXT = 'GAME_OVER'
+```
