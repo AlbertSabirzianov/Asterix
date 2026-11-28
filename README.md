@@ -18,6 +18,10 @@ python3 -m venv Asterix
 cd Asterix
 pip install -r requirements.txt
 ```
+Или установите зависимости с помощью uv:
+```commandline
+uv sync
+```
 Запустите игру
 ```commandline
 python3 main.py
