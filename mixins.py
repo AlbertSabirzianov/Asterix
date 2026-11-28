@@ -6,7 +6,7 @@ import sys
 
 import pygame
 
-import details
+import characters
 import settings
 
 
@@ -184,7 +184,7 @@ class RomansMixin(EventMixin):
     def add_roman_to_romans(self):
         """Добавляем Римлянина в игру."""
 
-        roman = details.Roman()
+        roman = characters.Roman()
         self.romans.add(roman)
 
     def romans_go(self):
@@ -211,7 +211,7 @@ class FlaskMixin(RomansMixin):
     def add_flask_to_flasks(self):
         """Добавляем волшебный напиток в игру."""
 
-        flask = details.MagicFlask()
+        flask = characters.MagicFlask()
         self.flasks.add(flask)
 
     def flask_go(self):
@@ -359,7 +359,7 @@ class CesarMixin(GameOverMenuMixin):
         """Движение Цезаря."""
 
         if self.gamer_win_romans and not self.cesar:
-            self.cesar.add(details.Cesar())
+            self.cesar.add(characters.Cesar())
         self.cesar.update(self.asterix_rect)
 
 
