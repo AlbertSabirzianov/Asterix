@@ -29,7 +29,7 @@ ROMANS_TIME_OUT = 50
 ROMANS_TIME_OUT_ENDS_SPEED = 1
 ROMANS_MAX_AMOUNT = 8
 ROMANS_ARMY_SIZE = 60
-ROMANS_SIZE_DIVIDER = 7
+ROMANS_SIZE_DIVIDER = 1.5
 ROMANS_SMOOTHNESS = 20
 ROMANS_INDENT = 10
 ROMANS_CRUSH_MUSIC_TIME_OUT = 10
@@ -49,7 +49,12 @@ GAMER_ALREADY_WIN = False # <-
 # пути до картинок
 PATH_TO_LANDSCAPE = 'images/landscape.png'
 PATH_TO_ASTERIX = 'images/Asterix_new_3.png'
-PATH_TO_ROMANS = 'images/w-romans.png'
+PATH_TO_ROMANS_DIVIDERS_DICT = {
+    'images/romans/i.png' : 2.2,
+    'images/romans/i-_1_.png': 1.2,
+    'images/romans/i-_2_.png': 1.2,
+    'images/romans/ri.png': 2.4
+}
 PATH_TO_FLASK = 'images/magic-flask.png'
 PATH_TO_ASTERIX_AND_IDEA_FIX = 'images/asterix_and_ideafix.png'
 PATH_TO_CESAR = 'images/cesar.png'

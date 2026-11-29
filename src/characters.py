@@ -24,12 +24,13 @@ class Roman(pygame.sprite.Sprite):
         )
 
         pygame.sprite.Sprite.__init__(self)
-        img_surf = pygame.image.load(settings.PATH_TO_ROMANS)
+        roman_image_path = random.choice(list(settings.PATH_TO_ROMANS_DIVIDERS_DICT.keys()))
+        img_surf = pygame.image.load(roman_image_path)
         self.image = pygame.transform.scale(
             img_surf,
             settings.get_size_of_character(
                 img_surf,
-                settings.ROMANS_SIZE_DIVIDER
+                settings.PATH_TO_ROMANS_DIVIDERS_DICT[roman_image_path]
             )
         ).convert_alpha()
         self.rect = self.image.get_rect(
