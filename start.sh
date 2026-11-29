@@ -6,5 +6,10 @@ cd "$(dirname "$0")"
 
 PYTHON=${PYTHON:-python3}
 
-"$PYTHON" -m pip install -r requirements.txt
-exec "$PYTHON" main.py
+if [ ! -x .venv/bin/python ]; then
+    "$PYTHON" -m venv .venv
+fi
+
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+exec python main.py
