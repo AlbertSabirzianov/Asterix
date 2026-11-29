@@ -8,8 +8,7 @@ import sys
 
 import pygame
 
-import settings
-import mixins
+from src import mixins, settings
 
 
 class Game(mixins.BlitMixin):
