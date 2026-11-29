@@ -6,8 +6,7 @@ import sys
 
 import pygame
 
-import characters
-import settings
+from src import characters, settings
 
 
 class InitGame:
