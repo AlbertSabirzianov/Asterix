@@ -6,7 +6,7 @@ import random
 
 import pygame
 
-import settings
+from src import settings
 
 
 class Roman(pygame.sprite.Sprite):

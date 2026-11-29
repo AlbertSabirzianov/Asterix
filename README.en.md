@@ -30,7 +30,7 @@ python3 main.py
 ```
 # Settings
 You can customize every aspect of the game. To do so,
-open the `settings.py` file and find the setting
+open the `src/settings.py` file and find the setting
 you need.
 ### Image and music settings
 All variables starting with PATH_ specify the path to an image, like here
