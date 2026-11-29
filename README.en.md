@@ -7,6 +7,8 @@ to drink it before running into the Romans. To do that, you need to run up to
 the flask with the potion. Have fun!
 # Technologies
 The game is written with the popular pygame library.
+One goal of the project is to show that a small, complete game can be built using only Pygame.
+The project does not use additional game engines or frameworks.
 # Installation
 Download the game to your computer
 ```commandline
