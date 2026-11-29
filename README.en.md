@@ -28,6 +28,9 @@ Run the game
 ```commandline
 python3 main.py
 ```
+
+For a quick start, run `sh start.sh` from the project directory. The script installs the dependencies and launches the game.
+
 # Settings
 You can customize every aspect of the game. To do so,
 open the `src/settings.py` file and find the setting
