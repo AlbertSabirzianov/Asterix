@@ -3,8 +3,8 @@ from unittest.mock import Mock, patch
 
 import pygame
 
-import settings
-from mixins import CesarMixin
+from src import settings
+from src.mixins import CesarMixin
 
 
 class SpawnTest(unittest.TestCase):
@@ -21,7 +21,7 @@ class SpawnTest(unittest.TestCase):
     @patch.object(settings, 'START_SCORE', settings.ROMANS_ARMY_SIZE)
     @patch.object(settings, 'GAMER_ALREADY_WIN', False)
     def test_cesar_retries_after_overlapping_spawn(self):
-        with patch('characters.random.randint', side_effect=[350, 250, 600, 400]):
+        with patch('src.characters.random.randint', side_effect=[350, 250, 600, 400]):
             self.game.cesar_go()
             self.assertFalse(settings.GAMER_ALREADY_WIN)
             self.assertFalse(self.game.cesar)
@@ -31,7 +31,7 @@ class SpawnTest(unittest.TestCase):
     @patch.object(settings, 'ASTERIX_HAS_SUPER_POWER', False)
     @patch.object(settings, 'ASTERIX_SUPER_POWER_TIME_OUT', 0)
     def test_flask_retries_after_overlapping_spawn(self):
-        with patch('characters.random.randint', side_effect=[350, 250, 600, 400]):
+        with patch('src.characters.random.randint', side_effect=[350, 250, 600, 400]):
             self.game.flask_go()
             self.assertFalse(settings.ASTERIX_HAS_SUPER_POWER)
             self.game.flask_music.play.assert_not_called()
