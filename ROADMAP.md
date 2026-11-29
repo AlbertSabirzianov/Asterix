@@ -13,4 +13,4 @@ Going forward, the project aims to make installation easy on any platform and to
 ## Testing
 
 Use Python's built-in `unittest` framework. Install the project's dependencies (including Pygame), then run `python3 -m unittest discover` from the repository root.
-Put new tests in `tests/`; the existing `test_spawn.py` remains at the repository root for now.
+Keep test files in `tests/`, including `tests/test_spawn.py`.
