@@ -212,7 +212,8 @@ class FlaskMixin(RomansMixin):
         """Добавляем волшебный напиток в игру."""
 
         flask = characters.MagicFlask()
-        self.flasks.add(flask)
+        if not flask.rect.colliderect(self.asterix_rect):
+            self.flasks.add(flask)
 
     def flask_go(self):
         """Появление волшебного напитка."""
@@ -359,7 +360,9 @@ class CesarMixin(GameOverMenuMixin):
         """Движение Цезаря."""
 
         if self.gamer_win_romans and not self.cesar:
-            self.cesar.add(characters.Cesar())
+            cesar = characters.Cesar()
+            if not cesar.rect.colliderect(self.asterix_rect):
+                self.cesar.add(cesar)
         self.cesar.update(self.asterix_rect)
 
 
