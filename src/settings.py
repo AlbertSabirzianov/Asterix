@@ -47,19 +47,19 @@ LOSE_GAME_TEXT = 'GAME_OVER'
 GAMER_ALREADY_WIN = False # <-
 
 # пути до картинок
-PATH_TO_LANDSCAPE = 'images/landscape.png'
-PATH_TO_ASTERIX = 'images/Asterix_new_3.png'
+PATH_TO_LANDSCAPE = 'images/Land_scape.png'
+PATH_TO_ASTERIX = 'images/Asterix_new.png'
 PATH_TO_ROMANS_DIVIDERS_DICT = {
-    'images/romans/i.png' : 2.2,
-    'images/romans/i-_1_.png': 1.2,
-    'images/romans/i-_2_.png': 1.2,
-    'images/romans/ri.png': 2.4
+    'images/romans/roman_shield_guard.png' : 2.2,
+    'images/romans/roman_horn_blower.png': 1.2,
+    'images/romans/roman_spear_soldier.png': 1.2,
+    'images/romans/roman_armored_soldier.png': 2.4
 }
-PATH_TO_FLASK = 'images/magic-flask.png'
-PATH_TO_ASTERIX_AND_IDEA_FIX = 'images/asterix_and_ideafix.png'
-PATH_TO_CESAR = 'images/cesar.png'
+PATH_TO_FLASK = 'images/Magic_flask.png'
+PATH_TO_ASTERIX_AND_IDEA_FIX = 'images/Asterix_ideafix.png'
+PATH_TO_CESAR = 'images/Asterix_cesar.png'
 PATH_TO_SUPER_POWER = 'images/superpower_new.png'
-PATH_TO_HELMET = 'images/casca.png'
+PATH_TO_HELMET = 'images/Asterix_casca.png'
 
 # пути до музыки
 PATH_TO_GAME_MUSIC = 'music/game_music.mp3'
