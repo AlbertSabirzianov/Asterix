@@ -1,4 +1,3 @@
-![Picture](images/asterix_and_ideafix.png)
 # Asterix
 A game about Asterix, the cleverest and bravest warrior of a small, unconquered Gaulish village!
 The goal of the game is to defeat the Roman army and Julius Caesar himself. Be careful:
