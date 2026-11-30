@@ -184,7 +184,8 @@ class RomansMixin(EventMixin):
         """Добавляем Римлянина в игру."""
 
         roman = characters.Roman()
-        self.romans.add(roman)
+        if not roman.rect.colliderect(self.asterix_rect):
+            self.romans.add(roman)
 
     def romans_go(self):
         """Движение Римлянина."""

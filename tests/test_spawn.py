@@ -14,6 +14,7 @@ class SpawnTest(unittest.TestCase):
         pygame.display.set_mode((800, 600))
         self.game = CesarMixin.__new__(CesarMixin)
         self.game.asterix_rect = pygame.Rect(300, 200, 100, 100)
+        self.game.romans = pygame.sprite.Group()
         self.game.cesar = pygame.sprite.Group()
         self.game.flasks = pygame.sprite.Group()
         self.game.flask_music = Mock()
@@ -27,6 +28,14 @@ class SpawnTest(unittest.TestCase):
             self.assertFalse(self.game.cesar)
             self.game.cesar_go()
         self.assertEqual(len(self.game.cesar), 1)
+
+    def test_roman_retries_after_overlapping_spawn(self):
+        with patch('src.characters.random.randint', side_effect=[350, 250, 600, 400]):
+            self.game.add_roman_to_romans()
+            self.assertFalse(self.game.romans)
+            self.game.add_roman_to_romans()
+
+        self.assertEqual(len(self.game.romans), 1)
 
     @patch.object(settings, 'ASTERIX_HAS_SUPER_POWER', False)
     @patch.object(settings, 'ASTERIX_SUPER_POWER_TIME_OUT', 0)
