@@ -4,7 +4,7 @@ from unittest.mock import Mock, patch
 import pygame
 
 from src import settings
-from src.mixins import CesarMixin
+from src.game_components import CesarController
 
 
 class SpawnTest(unittest.TestCase):
@@ -12,7 +12,7 @@ class SpawnTest(unittest.TestCase):
         pygame.display.init()
         self.addCleanup(pygame.display.quit)
         pygame.display.set_mode((800, 600))
-        self.game = CesarMixin.__new__(CesarMixin)
+        self.game = CesarController.__new__(CesarController)
         self.game.asterix_rect = pygame.Rect(300, 200, 100, 100)
         self.game.romans = pygame.sprite.Group()
         self.game.cesar = pygame.sprite.Group()
