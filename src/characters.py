@@ -6,7 +6,7 @@ import random
 
 import pygame
 
-from src import settings
+from src import settings, utils
 
 
 class Roman(pygame.sprite.Sprite):
@@ -28,7 +28,7 @@ class Roman(pygame.sprite.Sprite):
         img_surf = pygame.image.load(roman_image_path)
         self.image = pygame.transform.scale(
             img_surf,
-            settings.get_size_of_character(
+            utils.get_size_of_character(
                 img_surf,
                 settings.PATH_TO_ROMANS_DIVIDERS_DICT[roman_image_path]
             )
@@ -151,7 +151,7 @@ class Cesar(pygame.sprite.Sprite):
         cesar_image = pygame.image.load(settings.PATH_TO_CESAR).convert_alpha()
         self.image = pygame.transform.scale(
             cesar_image,
-            settings.get_size_of_character(
+            utils.get_size_of_character(
                 cesar_image,
                 settings.CESAR_SIZE_DIVIDER
             )

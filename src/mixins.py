@@ -6,7 +6,7 @@ import sys
 
 import pygame
 
-from src import characters, settings
+from src import characters, settings, utils
 
 
 class InitGame:
@@ -49,7 +49,7 @@ class InitGame:
         # Настройки астерикса
         self.asterix_surf = pygame.transform.scale(
             img_surf,
-            settings.get_size_of_character(
+            utils.get_size_of_character(
                 img_surf,
                 settings.ASTERIX_SIZE_DIVIDER
             )
@@ -78,7 +78,7 @@ class InitGame:
         ).convert_alpha()
         self.helmet_surf = pygame.transform.scale(
             helmet_img_surf,
-            settings.get_size_of_character(
+            utils.get_size_of_character(
                 helmet_img_surf,
                 settings.HELMET_DIVIDER
             )
