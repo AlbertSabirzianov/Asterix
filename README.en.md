@@ -9,23 +9,27 @@ The game is written with the popular pygame library.
 One goal of the project is to show that a small, complete game can be built using only Pygame.
 The project does not use additional game engines or frameworks.
 # Installation
-Download the game to your computer
-```commandline
+
+Clone the repository and enter the project directory:
+
+```sh
 git clone https://github.com/AlbertSabirzianov/Asterix.git
-```
-Install the dependencies
-```commandline
-python3 -m venv Asterix
 cd Asterix
-pip install -r requirements.txt
 ```
-Or install the dependencies with uv:
-```commandline
-uv sync
+
+With Python and pip on macOS or Linux:
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python main.py
 ```
-Run the game
-```commandline
-python3 main.py
+
+Or, with uv installed:
+
+```sh
+uv run python main.py
 ```
 
 For a quick start, run `sh start.sh` from the project directory. The script installs the dependencies and launches the game.
