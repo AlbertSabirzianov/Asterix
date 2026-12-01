@@ -8,10 +8,10 @@ import sys
 
 import pygame
 
-from src import mixins, settings
+from src import game_components, settings
 
 
-class Game(mixins.BlitMixin):
+class Game(game_components.GameRenderer):
     """
     Основной класс Игры.
     """

@@ -1,6 +1,6 @@
 """
-  Классы миксины для разного функционала
-  основного класса игры Game.
+  Компоненты, из которых по цепочке наследования
+  строится основной класс игры Game.
 """
 import sys
 
@@ -9,7 +9,7 @@ import pygame
 from src import characters, settings
 
 
-class InitGame:
+class GameInitializer:
     """Класс создания игрового пространства."""
 
     def __init__(self):
@@ -95,7 +95,7 @@ class InitGame:
         self.flasks = pygame.sprite.Group()
 
 
-class EventMixin(InitGame):
+class EventHandler(GameInitializer):
     """Класс для обработки событий в игре."""
 
     @staticmethod
@@ -177,7 +177,7 @@ class EventMixin(InitGame):
             self.asterix_go_up()
 
 
-class RomansMixin(EventMixin):
+class RomansController(EventHandler):
     """Класс для обработки Римлян."""
 
     def add_roman_to_romans(self):
@@ -205,7 +205,7 @@ class RomansMixin(EventMixin):
         )
 
 
-class FlaskMixin(RomansMixin):
+class FlaskController(RomansController):
     """Класс обработки волшебного напитка."""
 
     def add_flask_to_flasks(self):
@@ -229,7 +229,7 @@ class FlaskMixin(RomansMixin):
         self.flasks.update(self.asterix_rect, self.flask_music)
 
 
-class GameOverMenuMixin(FlaskMixin):
+class GameOverMenu(FlaskController):
     """
     Класс с меню "Конец Игры".
     """
@@ -343,7 +343,7 @@ class GameOverMenuMixin(FlaskMixin):
             self.clock.tick(settings.FTP)
 
 
-class CesarMixin(GameOverMenuMixin):
+class CesarController(GameOverMenu):
     """Класс действий Цезаря."""
 
     @property
@@ -366,7 +366,7 @@ class CesarMixin(GameOverMenuMixin):
         self.cesar.update(self.asterix_rect)
 
 
-class BlitMixin(CesarMixin):
+class GameRenderer(CesarController):
     """
     Класс отображения на экране предметов и героев.
     """
