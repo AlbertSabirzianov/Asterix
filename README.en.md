@@ -4,6 +4,9 @@ The goal of the game is to defeat the Roman army and Julius Caesar himself. Be c
 Asterix is invulnerable only while under the effect of the magic potion, so don't forget
 to drink it before running into the Romans. To do that, you need to run up to
 the flask with the potion. Have fun!
+
+![Game screenshot](images/screenshot.png)
+
 # Technologies
 The game is written with the popular pygame library.
 One goal of the project is to show that a small, complete game can be built using only Pygame.
