@@ -3,8 +3,6 @@
   переменные помеченные знаком <- меняются во
   время игры и должны быть перезаписаны для новой игры.
 """
-from typing import Tuple
-
 FTP = 60
 
 TOP_OF_SCREEN = (0, 0)
@@ -83,12 +81,3 @@ START_SCORE = 0 # <-
 
 HELP_TEXT = 'press enter to continue, ' \
             'press esc to exit'
-
-
-def get_size_of_character(img_srf, divider) -> Tuple[int, int]:
-    """Возвращает размер персонажа."""
-
-    rect = img_srf.get_rect()
-    width = rect.width // divider
-    height = rect.height // divider
-    return width, height
