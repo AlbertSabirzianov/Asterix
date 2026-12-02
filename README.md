@@ -84,7 +84,7 @@ PATH_TO_ROMANS_FLY_MUSIC = 'music/romans_fly.mp3'
 ```python
 ASTERIX_POSITION = (300, 300)
 ``` 
-Настройка колличества жизней
+Начальный запас здоровья Астерикса. Когда здоровье падает до нуля, Астерикс проигрывает.
 ```python
 ASTERIX_LIVES = 100
 ```
