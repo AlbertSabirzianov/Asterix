@@ -13,6 +13,8 @@ One goal of the project is to show that a small, complete game can be built usin
 The project does not use additional game engines or frameworks.
 # Installation
 
+The project requires Python 3.8 through 3.12 (see [`pyproject.toml`](pyproject.toml)). If you use the `venv` steps below, run `python3 --version` first to check which Python will create the environment.
+
 Clone the repository and enter the project directory:
 
 ```sh
