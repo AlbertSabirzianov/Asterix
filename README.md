@@ -123,10 +123,7 @@ ROMANS_MAX_AMOUNT = 8
 ```python
 ROMANS_ARMY_SIZE = 60
 ```
-Размер Римлянина (чем больше число - тем меньше Римлянин и наоборот)
-```python
-ROMANS_SIZE_DIVIDER = 7
-```
+Размер каждого римлянина задаётся отдельно: измените делитель для его изображения в `PATH_TO_ROMANS_DIVIDERS_DICT` в `src/settings.py`. Чем больше делитель, тем меньше спрайт.
 Плавность движения Римлянина
 ```python
 ROMANS_SMOOTHNESS = 20
