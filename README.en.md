@@ -83,7 +83,7 @@ Asterix's starting position
 ```python
 ASTERIX_POSITION = (300, 300)
 ```
-Number of lives
+Asterix's starting health. The game is lost when it reaches zero or below.
 ```python
 ASTERIX_LIVES = 100
 ```
