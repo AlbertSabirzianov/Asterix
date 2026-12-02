@@ -99,7 +99,7 @@ Speed under the effect of the magic potion
 ```python
 ASTERIX_MAGIC_SPEED = 20
 ```
-Duration of the magic potion's effect
+Duration of the magic potion's effect, counted in game frames by default. At 60 FPS, 200 frames is about 3.3 seconds.
 ```python
 ASTERIX_SUPER_POWER_TIME_OUT = 200
 ```
