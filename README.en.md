@@ -48,16 +48,21 @@ You can customize every aspect of the game. To do so,
 open the `src/settings.py` file and find the setting
 you need.
 ### Image and music settings
-All variables starting with PATH_ specify the path to an image, like here
+These image paths come from `src/settings.py`. In `PATH_TO_ROMANS_DIVIDERS_DICT`, each key is a Roman sprite path and each value is its size divisor.
 ```python
-PATH_TO_LANDSCAPE = 'images/landscape.png'
-PATH_TO_ASTERIX = 'images/Asterix_new_3.png'
-PATH_TO_ROMANS = 'images/w-romans.png'
-PATH_TO_FLASK = 'images/magic-flask.png'
-PATH_TO_ASTERIX_AND_IDEA_FIX = 'images/asterix_and_ideafix.png'
-PATH_TO_CESAR = 'images/cesar.png'
+PATH_TO_LANDSCAPE = 'images/Land_scape.png'
+PATH_TO_ASTERIX = 'images/Asterix_new.png'
+PATH_TO_ROMANS_DIVIDERS_DICT = {
+    'images/romans/roman_shield_guard.png': 2.2,
+    'images/romans/roman_horn_blower.png': 1.2,
+    'images/romans/roman_spear_soldier.png': 1.2,
+    'images/romans/roman_armored_soldier.png': 2.4
+}
+PATH_TO_FLASK = 'images/Magic_flask.png'
+PATH_TO_ASTERIX_AND_IDEA_FIX = 'images/Asterix_ideafix.png'
+PATH_TO_CESAR = 'images/Asterix_cesar.png'
 PATH_TO_SUPER_POWER = 'images/superpower_new.png'
-PATH_TO_HELMET = 'images/casca.png'
+PATH_TO_HELMET = 'images/Asterix_casca.png'
 ```
 Or to a sound file, like here
 ```python
