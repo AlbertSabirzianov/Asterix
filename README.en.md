@@ -124,10 +124,7 @@ Size of the Roman army
 ```python
 ROMANS_ARMY_SIZE = 60
 ```
-Size of a Roman (the larger the number, the smaller the Roman is, and vice versa)
-```python
-ROMANS_SIZE_DIVIDER = 7
-```
+To resize a Roman sprite, change the divisor for its image path in `PATH_TO_ROMANS_DIVIDERS_DICT` in [`src/settings.py`](src/settings.py). A larger divisor makes the sprite smaller.
 Smoothness of a Roman's movement
 ```python
 ROMANS_SMOOTHNESS = 20
