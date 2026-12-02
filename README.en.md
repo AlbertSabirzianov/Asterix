@@ -37,6 +37,12 @@ uv run python main.py
 
 For a quick start, run `sh start.sh` from the project directory. The script installs the dependencies and launches the game.
 
+## Controls
+
+- **Arrow keys**: move Asterix.
+- **Enter**: start a new game from the victory or defeat screen.
+- **Esc**: quit the game.
+
 # Settings
 You can customize every aspect of the game. To do so,
 open the `src/settings.py` file and find the setting
