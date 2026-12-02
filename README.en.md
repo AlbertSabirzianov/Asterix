@@ -112,7 +112,7 @@ Speed at which Romans fly after being hit by Asterix
 ```python
 ROMANS_FLY_SPEED = 50
 ```
-Delay between new Romans appearing (how often a new Roman spawns)
+Spawn cooldown, counted in game frames with the default settings. At 60 FPS, 50 frames is about 0.83 seconds. Spawning still waits for room below `ROMANS_MAX_AMOUNT`.
 ```python
 ROMANS_TIME_OUT = 50
 ```
