@@ -13,23 +13,27 @@
 Одна из целей проекта — показать, что небольшую законченную игру можно создать только с библиотекой Pygame.
 Проект не использует дополнительные игровые движки или фреймворки.
 # Установка
-Скачайте игру на свой компьютер
-```commandline
+
+Клонируйте репозиторий и перейдите в каталог проекта:
+
+```sh
 git clone https://github.com/AlbertSabirzianov/Asterix.git
-```
-Установите зависимости
-```commandline
-python3 -m venv Asterix
 cd Asterix
-pip install -r requirements.txt
 ```
-Или установите зависимости с помощью uv:
-```commandline
-uv sync
+
+С помощью Python и pip на macOS или Linux:
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python main.py
 ```
-Запустите игру
-```commandline
-python3 main.py
+
+Или, если у вас установлен uv:
+
+```sh
+uv run python main.py
 ```
 
 Быстрый запуск: в каталоге проекта выполните `sh start.sh`. Скрипт установит зависимости и запустит игру.
