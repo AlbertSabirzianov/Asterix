@@ -14,3 +14,8 @@ Going forward, the project aims to make installation easy on any platform and to
 
 Use Python's built-in `unittest` framework. Install the project's dependencies (including Pygame), then run `python3 -m unittest discover` from the repository root.
 Keep test files in `tests/`, including [`tests/test_spawn.py`](tests/test_spawn.py).
+
+## Contributing
+
+Start with an [open issue](https://github.com/AlbertSabirzianov/Asterix/issues), or [open a new issue](https://github.com/AlbertSabirzianov/Asterix/issues/new) if your proposed change isn't listed.
+Open a pull request and link it to the issue it addresses. Thanks for contributing!
