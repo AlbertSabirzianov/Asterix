@@ -9,6 +9,7 @@ Going forward, the project aims to make installation easy on any platform and to
 - [`game_components.py`](src/game_components.py) builds `Game` as one chain of components, each subclassing the one before it: `GameInitializer` (screen, images, sounds and sprite groups), `EventHandler` (keys and Asterix's movement), `RomansController` (sending in the Romans), `FlaskController` (the magic potion and how long its power lasts), `GameOverMenu` (the win or lose menu and resetting the game), `CesarController` (bringing in Caesar once the Roman army is beaten, and checking for a win or Asterix's death) and `GameRenderer` (drawing each part on screen).
 - [`characters.py`](src/characters.py) holds the sprites, each reacting to Asterix in its `update()`: a `Roman` costs Asterix lives, or flies away and adds to the score while the potion works; the `MagicFlask` gives him the potion; catching `Cesar` wins the game.
 - [`settings.py`](src/settings.py) holds every value the game is tuned by (speeds, lives, sizes, image and sound paths). The ones marked `# <-` change during play and are put back for a new game.
+- [`utils.py`](src/utils.py) provides `get_size_of_character()`, the shared helper that computes sprite dimensions by floor-dividing the source width and height by the scale divisor. See its [unit test](tests/test_utils.py).
 
 ## Testing
 
