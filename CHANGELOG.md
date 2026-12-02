@@ -20,4 +20,5 @@ under `Unreleased`.
 
 ### Fixed
 
+- [`start.sh`](start.sh) creates or reuses the project's `.venv`, then installs dependencies and launches the game inside it (#50).
 - Removed the tracked `__pycache__/` directory from the repository and added `__pycache__/` and `*.pyc` to `.gitignore` (#5).
