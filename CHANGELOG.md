@@ -13,7 +13,7 @@ under `Unreleased`.
 - The game itself: a pygame action game in which Asterix fights the Roman army and Julius Caesar, becoming invulnerable only while under the effect of the magic potion.
 - Fullscreen gameplay with keyboard movement, magic-potion pickups, lives, score tracking, and a win/lose menu that restarts with Enter and exits with Esc.
 - Configurable settings in [`src/settings.py`](src/settings.py) for characters, speeds, lives, super-power duration, army size, and image/music paths. See the [Russian README](README.md#настройки) or [English README](README.en.md#settings) for examples.
-- Russian-language README with installation, launch, and configuration instructions.
+- Installation, launch, and configuration instructions in the [Russian README](README.md) and the [English README](README.en.md).
 - BSD 2-Clause license.
 - `ROADMAP.md` describing the project's goals: easy installation on any platform and documentation in English as well as Russian (#10).
 - `CHANGELOG.md` to track notable changes (#15).
