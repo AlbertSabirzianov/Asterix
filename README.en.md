@@ -120,7 +120,7 @@ Maximum number of Romans on the screen
 ```python
 ROMANS_MAX_AMOUNT = 8
 ```
-Size of the Roman army
+Score threshold for the Roman phase. Reaching it stops new Romans from spawning and allows Caesar to appear.
 ```python
 ROMANS_ARMY_SIZE = 60
 ```
