@@ -11,6 +11,8 @@ Going forward, the project aims to make installation easy on any platform and to
 - [`settings.py`](src/settings.py) holds every value the game is tuned by (speeds, lives, sizes, image and sound paths). The ones marked `# <-` change during play and are put back for a new game.
 - [`utils.py`](src/utils.py) provides `get_size_of_character()`, the shared helper that computes sprite dimensions by floor-dividing the source width and height by the scale divisor. See its [unit test](tests/test_utils.py).
 
+To add a Roman sprite variant, put its image in [`images/romans/`](images/romans/) and add its path (relative to the repository root) and a positive size divisor to `PATH_TO_ROMANS_DIVIDERS_DICT` in [`src/settings.py`](src/settings.py). Each new Roman picks randomly from the entries in that mapping.
+
 ## Testing
 
 Use Python's built-in `unittest` framework. Install the project's dependencies (including Pygame), then run `python3 -m unittest discover` from the repository root.
