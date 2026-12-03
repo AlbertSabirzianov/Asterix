@@ -42,6 +42,8 @@ uv run python main.py
 
 For a quick start, run `sh start.sh` from the project directory. The script installs the dependencies and launches the game.
 
+If your default `python3` is outside the supported range, use an installed supported interpreter when creating a new environment, for example `PYTHON=python3.12 sh start.sh`. The script reuses an existing `.venv`, so `PYTHON` does not replace its interpreter.
+
 ## Controls
 
 - **Arrow keys**: move Asterix.
