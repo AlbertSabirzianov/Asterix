@@ -18,6 +18,10 @@ under `Unreleased`.
 - `ROADMAP.md` describing the project's goals: easy installation on any platform and documentation in English as well as Russian (#10).
 - `CHANGELOG.md` to track notable changes (#15).
 
+### Changed
+
+- Moved the spawn tests to [`tests/test_spawn.py`](tests/test_spawn.py) ([#51](https://github.com/AlbertSabirzianov/Asterix/pull/51)). Run `python3 -m unittest discover` from the repository root to include them in the suite.
+
 ### Fixed
 
 - [`start.sh`](start.sh) creates or reuses the project's `.venv`, then installs dependencies and launches the game inside it (#50).
