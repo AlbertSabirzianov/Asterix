@@ -151,3 +151,7 @@ Text shown when you lose
 ```python
 LOSE_GAME_TEXT = 'GAME_OVER'
 ```
+
+## Contributing
+
+See the [roadmap](ROADMAP.md) for the project layout, [test instructions](ROADMAP.md#testing), and [how to contribute](ROADMAP.md#contributing).
